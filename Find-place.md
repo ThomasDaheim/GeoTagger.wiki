@@ -14,6 +14,7 @@ With GeoNames several places or districts may lie close to a photo. If more than
 ![Choose place](https://raw.githubusercontent.com/wiki/ThomasDaheim/GeoTagger/images/choose-place.png)
 
 * The list shows "state; city; sublocation (distance)", the best answer first. The fields below can be edited.
+* "Use" and "Cancel" are always there. The buttons for the rest of the run appear only while it has more files: "Use for all" and "Cancel all" if other files of the run would change, "Nearest for all" if more windows would follow.
 * **Use**: these files get the place as shown in the fields.
 * **Use for all**: these files and all files of the run not decided in an earlier window get these values - including the files that needed no window. No more windows.
 * **Nearest for all**: these files and the rest of the run get the best answer, no more windows.

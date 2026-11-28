@@ -20,13 +20,13 @@ Click a header to sort, drag it to move the column. Widths, order and visibility
 
 ![Filters](https://raw.githubusercontent.com/wiki/ThomasDaheim/GeoTagger/images/filters.png)
 
-One button per group - a click switches to the next value:
+One button per group - each click switches to the next value, after the last one the group shows all files again:
 
-| Button | Values |
+| Button | Values, in the order of the clicks |
 |---|---|
-| Coordinates | With coordinates, Without coordinates |
-| Place | With place, Without place |
-| Altitude | With altitude, Without altitude |
+| Coordinates | Without coordinates, With coordinates |
+| Place | Without place, With place |
+| Altitude | Without altitude, With altitude |
 | Status | Changed, Unchanged |
 | File type | Images, RAW, Videos |
 
