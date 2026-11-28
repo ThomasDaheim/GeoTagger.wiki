@@ -23,4 +23,6 @@ Then [GeoTagger](https://github.com/ThomasDaheim/GeoTagger): `gradlew build`
 
 `build\install\GeoTagger\bin\GeoTagger.bat` - or `gradlew run` in the GeoTagger folder.
 
+For the desktop or the start menu: create a shortcut to `GeoTagger.bat`, then shortcut -> Properties -> "Change Icon..." and select `GeoTagger.ico` from the same folder.
+
 At the first start GeoTagger looks for ExifTool on the PATH. If it isn't there, GeoTagger asks for it in the [Preferences](Preferences). The status bar shows the ExifTool in use, e.g. `ExifTool 13.59 - C:\Tools\exiftool.exe`; "Help" -> "About GeoTagger" shows it as well.
