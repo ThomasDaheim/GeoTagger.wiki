@@ -1,0 +1,1 @@
+GeoTagger stands on the shoulders of [ExifTool](https://exiftool.org), [Leaflet](https://leafletjs.com), [OpenStreetMap](https://www.openstreetmap.org), [GeoNames](https://www.geonames.org) and many more - thanks to everyone who shares their work!
